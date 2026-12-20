@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Planets | Beyond Earth</title>
+    <link rel="stylesheet" href="planets.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+<header class="navbar">
+    <a href="index.html" class="logo">BEYOND<span> EARTH</span></a>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="planets.html" class="active">Planets</a>
+        <a href="missions.html">Missions</a>
+        <a href="discoveries.html">Discoveries</a>
+        <a href="deepspace.html">Deep Space</a>
+    </nav>
+</header>
+<main class="gallery" id="gallery">
+    <div class="stars stars-one"></div>
+    <div class="stars stars-two"></div>
+    <section class="heading">
+        <p class="eyebrow">A JOURNEY THROUGH OUR COSMIC NEIGHBOURHOOD</p>
+        <h1>EXPLORE THE PLANETS</h1>
+        <p class="subtitle">Eight worlds. Eight unique stories. One extraordinary solar system.</p>
+        <p class="instruction">SELECT A PLANET TO BEGIN YOUR JOURNEY</p>
+    </section>
+    <section class="grid">
+        <a href="#mercury" class="card">
+            <div class="card-image">
+                <span class="index">01</span>
+                <div class="planet mercury" role="img" aria-label="Mercury"></div>
+            </div>
+            <div class="card-content">
+                <p class="card-type">TERRESTRIAL PLANET</p>
+                <h2>Mercury</h2>
+                <p class="card-desc">The smallest planet and the closest to our Sun.</p>
+                <span class="explore-link">EXPLORE PLANET ↗</span>
+            </div>
+        </a>
+        <a href="#venus" class="card">
+            <div class="card-image">
+                <span class="index">02</span>
+                <div class="planet venus" role="img" aria-label="Venus"></div>
+            </div>
+            <div class="card-content">
+                <p class="card-type">TERRESTRIAL PLANET</p>
+                <h2>Venus</h2>
+                <p class="card-desc">A world of extreme heat and a thick atmosphere.</p>
+                <span class="explore-link">EXPLORE PLANET ↗</span>
+            </div>
+        </a>
+        <a href="#earth" class="card">
+            <div class="card-image">
+                <span class="index">03</span>
+                <div class="planet earth" role="img" aria-label="Earth"></div>
+            </div>
+            <div class="card-content">
+                <p class="card-type">TERRESTRIAL PLANET</p>
+                <h2>Earth</h2>
+                <p class="card-desc">Our home planet, a world filled with life.</p>
+                <span class="explore-link">EXPLORE PLANET ↗</span>
+            </div>
+        </a>
+        <a href="#mars" class="card">
+            <div class="card-image">
+                <span class="index">04</span>
+                <div class="planet mars" role="img" aria-label="Mars"></div>
+            </div>
+            <div class="card-content">
+                <p class="card-type">TERRESTRIAL PLANET</p>
+                <h2>Mars</h2>
+                <p class="card-desc">The red world with giant volcanoes and ancient valleys.</p>
+                <span class="explore-link">EXPLORE PLANET ↗</span>
+            </div>
+        </a>
+        <a href="#jupiter" class="card">
+            <div class="card-image">
+                <span class="index">05</span>
+                <div class="planet jupiter" role="img" aria-label="Jupiter"></div>
+            </div>
+            <div class="card-content">
+                <p class="card-type">GAS GIANT</p>
+                <h2>Jupiter</h2>
+                <p class="card-desc">The largest planet, famous for its enormous storms.</p>
+                <span class="explore-link">EXPLORE PLANET ↗</span>
+            </div>
+        </a>
+        <a href="#saturn" class="card saturn-card">
+            <div class="card-image">
+                <span class="index">06</span>
+                <div class="planet saturn" role="img" aria-label="Saturn"></div>
+            </div>
+            <div class="card-content">
+                <p class="card-type">GAS GIANT</p>
+                <h2>Saturn</h2>
+                <p class="card-desc">A magnificent gas giant surrounded by icy rings.</p>
+                <span class="explore-link">EXPLORE PLANET ↗</span>
+            </div>
+        </a>
+        <a href="#uranus" class="card">
+            <div class="card-image">
+                <span class="index">07</span>
+                <div class="planet uranus" role="img" aria-label="Uranus"></div>
+            </div>
+            <div class="card-content">
+                <p class="card-type">ICE GIANT</p>
+                <h2>Uranus</h2>
+                <p class="card-desc">An icy blue-green world that rotates on its side.</p>
+                <span class="explore-link">EXPLORE PLANET ↗</span>
+            </div>
+        </a>
+        <a href="#neptune" class="card">
+            <div class="card-image">
+                <span class="index">08</span>
+                <div class="planet neptune" role="img" aria-label="Neptune"></div>
+            </div>
+            <div class="card-content">
+                <p class="card-type">ICE GIANT</p>
+                <h2>Neptune</h2>
+                <p class="card-desc">The distant blue planet with powerful winds.</p>
+                <span class="explore-link">EXPLORE PLANET ↗</span>
+            </div>
+        </a>
+    </section>
+</main>
+<section class="detail" id="mercury">
+    <div class="detail-box">
+        <div class="info">
+            <p class="number">PLANET 01 / 08</p>
+            <p class="type">TERRESTRIAL PLANET</p>
+            <h2>Mercury</h2>
+            <h3>THE SWIFT PLANET</h3>
+            <p class="detail-desc">Mercury is the smallest planet in our solar system and the closest to the Sun. Its heavily cratered surface resembles Earth's Moon. Despite being closest to the Sun, it is not the hottest planet.</p>
+            <div class="stats">
+                <div><span>DIAMETER</span><strong>4,879 km</strong></div>
+                <div><span>DAY LENGTH</span><strong>58.6 Earth days</strong></div>
+                <div><span>YEAR LENGTH</span><strong>88 Earth days</strong></div>
+                <div><span>MOONS</span><strong>0</strong></div>
+            </div>
+            <div class="fact">
+                <span>✦ DID YOU KNOW?</span>
+                <p>A year on Mercury lasts just 88 Earth days.</p>
+            </div>
+            <a href="#gallery" class="back">← BACK TO PLANETS</a>
+        </div>
+        <div class="visual">
+            <div class="glow mercury-glow"></div>
+            <div class="planet mercury" role="img" aria-label="Mercury"></div>
+            <span class="label">MERCURY</span>
+        </div>
+    </div>
+</section>
+<section class="detail" id="venus">
+    <div class="detail-box">
+        <div class="info">
+            <p class="number">PLANET 02 / 08</p>
+            <p class="type">TERRESTRIAL PLANET</p>
+            <h2>Venus</h2>
+            <h3>THE MORNING STAR</h3>
+            <p class="detail-desc">Venus is wrapped in thick clouds of carbon dioxide. Its intense greenhouse effect makes it the hottest planet in the solar system. Its surface has mountains, plains and thousands of volcanoes.</p>
+            <div class="stats">
+                <div><span>DIAMETER</span><strong>12,104 km</strong></div>
+                <div><span>DAY LENGTH</span><strong>243 Earth days</strong></div>
+                <div><span>YEAR LENGTH</span><strong>225 Earth days</strong></div>
+                <div><span>MOONS</span><strong>0</strong></div>
+            </div>
+            <div class="fact">
+                <span>✦ DID YOU KNOW?</span>
+                <p>Venus rotates in the opposite direction to most planets.</p>
+            </div>
+            <a href="#gallery" class="back">← BACK TO PLANETS</a>
+        </div>
+        <div class="visual">
+            <div class="glow venus-glow"></div>
+            <div class="planet venus" role="img" aria-label="Venus"></div>
+            <span class="label">VENUS</span>
+        </div>
+    </div>
+</section>
+<section class="detail" id="earth">
+    <div class="detail-box">
+        <div class="info">
+            <p class="number">PLANET 03 / 08</p>
+            <p class="type">TERRESTRIAL PLANET</p>
+            <h2>Earth</h2>
+            <h3>OUR PALE BLUE DOT</h3>
+            <p class="detail-desc">Earth is the only known planet to support life. Its oceans, atmosphere and magnetic field create conditions that make our world habitable. Around 71 percent of its surface is water.</p>
+            <div class="stats">
+                <div><span>DIAMETER</span><strong>12,742 km</strong></div>
+                <div><span>DAY LENGTH</span><strong>24 hours</strong></div>
+                <div><span>YEAR LENGTH</span><strong>365.25 days</strong></div>
+                <div><span>MOONS</span><strong>1</strong></div>
+            </div>
+            <div class="fact">
+                <span>✦ DID YOU KNOW?</span>
+                <p>Earth is the only known world with stable liquid water on its surface.</p>
+            </div>
+            <a href="#gallery" class="back">← BACK TO PLANETS</a>
+        </div>
+        <div class="visual">
+            <div class="glow earth-glow"></div>
+            <div class="planet earth" role="img" aria-label="Earth"></div>
+            <span class="label">EARTH</span>
+        </div>
+    </div>
+</section>
+<section class="detail" id="mars">
+    <div class="detail-box">
+        <div class="info">
+            <p class="number">PLANET 04 / 08</p>
+            <p class="type">TERRESTRIAL PLANET</p>
+            <h2>Mars</h2>
+            <h3>THE RED PLANET</h3>
+            <p class="detail-desc">Mars gets its reddish appearance from iron minerals in its soil.It has enormous volcanoes, deep canyons and evidence of ancient rivers and lakes. Robotic explorers continue to study its surface.</p>
+            <div class="stats">
+                <div><span>DIAMETER</span><strong>6,779 km</strong></div>
+                <div><span>DAY LENGTH</span><strong>24.6 hours</strong></div>
+                <div><span>YEAR LENGTH</span><strong>687 Earth days</strong></div>
+                <div><span>MOONS</span><strong>2</strong></div>
+            </div>
+            <div class="fact">
+                <span>✦ DID YOU KNOW?</span>
+                <p>Mars is home to Olympus Mons, the largest known volcano in the solar system.</p>
+            </div>
+            <a href="#gallery" class="back">← BACK TO PLANETS</a>
+        </div>
+        <div class="visual">
+            <div class="glow mars-glow"></div>
+            <div class="planet mars" role="img" aria-label="Mars"></div>
+            <span class="label">MARS</span>
+        </div>
+    </div>
+</section>
+<section class="detail" id="jupiter">
+    <div class="detail-box">
+        <div class="info">
+            <p class="number">PLANET 05 / 08</p>
+            <p class="type">GAS GIANT</p>
+            <h2>Jupiter</h2>
+            <h3>THE KING OF PLANETS</h3>
+            <p class="detail-desc">Jupiter is the largest planet in our solar system. Its atmosphere contains swirling clouds and enormous storms, including the famous Great Red Spot, a storm that has lasted for centuries.</p>
+            <div class="stats">
+                <div><span>DIAMETER</span><strong>139,820 km</strong></div>
+                <div><span>DAY LENGTH</span><strong>9.9 hours</strong></div>
+                <div><span>YEAR LENGTH</span><strong>11.86 Earth years</strong></div>
+                <div><span>KNOWN MOONS</span><strong>95+</strong></div>
+            </div>
+            <div class="fact">
+                <span>✦ DID YOU KNOW?</span>
+                <p>Jupiter is so massive that all the other planets could fit inside it.</p>
+            </div>
+            <a href="#gallery" class="back">← BACK TO PLANETS</a>
+        </div>
+        <div class="visual">
+            <div class="glow jupiter-glow"></div>
+            <div class="planet jupiter" role="img" aria-label="Jupiter"></div>
+            <span class="label">JUPITER</span>
+        </div>
+    </div>
+</section>
+<section class="detail" id="saturn">
+    <div class="detail-box">
+        <div class="info">
+            <p class="number">PLANET 06 / 08</p>
+            <p class="type">GAS GIANT</p>
+            <h2>Saturn</h2>
+            <h3>THE RINGED PLANET</h3>
+            <p class="detail-desc">Saturn is famous for its spectacular ring system, made mostly of countless pieces of ice and rock. It is a gas giant with a pale golden atmosphere and a large collection of moons.</p>
+            <div class="stats">
+                <div><span>DIAMETER</span><strong>116,460 km</strong></div>
+                <div><span>DAY LENGTH</span><strong>10.7 hours</strong></div>
+                <div><span>YEAR LENGTH</span><strong>29.4 Earth years</strong></div>
+                <div><span>KNOWN MOONS</span><strong>140+</strong></div>
+            </div>
+            <div class="fact">
+                <span>✦ DID YOU KNOW?</span>
+                <p>Saturn has an extensive ring system made mostly of ice and rock.</p>
+            </div>
+            <a href="#gallery" class="back">← BACK TO PLANETS</a>
+        </div>
+        <div class="visual saturn-visual">
+            <div class="glow saturn-glow"></div>
+            <div class="planet saturn" role="img" aria-label="Saturn"></div>
+            <span class="label">SATURN</span>
+        </div>
+    </div>
+</section>
+<section class="detail" id="uranus">
+    <div class="detail-box">
+        <div class="info">
+            <p class="number">PLANET 07 / 08</p>
+            <p class="type">ICE GIANT</p>
+            <h2>Uranus</h2>
+            <h3>THE SIDEWAYS PLANET</h3>
+            <p class="detail-desc">Uranus is an ice giant with a blue-green colour caused by methane in its atmosphere. It rotates on its side, giving it some of the most extreme seasons in the solar system.</p>
+            <div class="stats">
+                <div><span>DIAMETER</span><strong>50,724 km</strong></div>
+                <div><span>DAY LENGTH</span><strong>17.2 hours</strong></div>
+                <div><span>YEAR LENGTH</span><strong>84 Earth years</strong></div>
+                <div><span>KNOWN MOONS</span><strong>28</strong></div>
+            </div>
+            <div class="fact">
+                <span>✦ DID YOU KNOW?</span>
+                <p>Uranus rotates at an extreme tilt of about 98 degrees.</p>
+            </div>
+            <a href="#gallery" class="back">← BACK TO PLANETS</a>
+        </div>
+        <div class="visual">
+            <div class="glow uranus-glow"></div>
+            <div class="planet uranus" role="img" aria-label="Uranus"></div>
+            <span class="label">URANUS</span>
+        </div>
+    </div>
+</section>
+<section class="detail" id="neptune">
+    <div class="detail-box">
+        <div class="info">
+            <p class="number">PLANET 08 / 08</p>
+            <p class="type">ICE GIANT</p>
+            <h2>Neptune</h2>
+            <h3>THE DISTANT BLUE WORLD</h3>
+            <p class="detail-desc">Neptune is the most distant planet from the Sun. Its deep blue atmosphere contains powerful winds and huge storms. It is cold,dark and remarkably dynamic.</p>
+            <div class="stats">
+                <div><span>DIAMETER</span><strong>49,244 km</strong></div>
+                <div><span>DAY LENGTH</span><strong>16.1 hours</strong></div>
+                <div><span>YEAR LENGTH</span><strong>165 Earth years</strong></div>
+                <div><span>KNOWN MOONS</span><strong>16</strong></div>
+            </div>
+            <div class="fact">
+                <span>✦ DID YOU KNOW?</span>
+                <p>Neptune experiences some of the fastest winds in the solar system.</p>
+            </div>
+            <a href="#gallery" class="back">← BACK TO PLANETS</a>
+        </div>
+        <div class="visual">
+            <div class="glow neptune-glow"></div>
+            <div class="planet neptune" role="img" aria-label="Neptune"></div>
+            <span class="label">NEPTUNE</span>
+        </div>
+    </div>
+</section>
+</body>
+</html>
